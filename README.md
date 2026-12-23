@@ -1,38 +1,52 @@
-<h1 align="center">Hi 👋, I'm Amit Bar-Gil</h1>
-<h3 align="center">A Passionate Back-End & DevOps Engineer from Israel living in Spain</h3>
+# Hi, I'm Amit Bar-Gil
 
-<p align="center">Feel free to ask me about <strong>NestJS, Prisma, PostgreSQL, CI/CD, Python, K8S, Docker</strong> or reach out via <strong>amit217@yandex.com</strong>.</p>
+### Backend Engineer · DevOps · Systems & Infrastructure
 
-### 🤝 Connect with me:
-<p align="center">
-  <a href="https://linkedin.com/in/amitbg"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="30" /></a>&nbsp;
-  <a href="https://instagram.com/amit_bargil"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="30" /></a>&nbsp;
-</p>
+I'm a software engineer based in Spain, originally from Israel. I build backend systems, work with cloud infrastructure, and enjoy solving complex engineering problems.
 
-### 💻 Skills:
-#### Languages:
-![JavaScript](https://img.shields.io/badge/-JavaScript-000?&logo=JavaScript)
-![Python](https://img.shields.io/badge/-Python-000?&logo=Python)
-![TypeScript](https://img.shields.io/badge/-TypeScript-000?&logo=TypeScript)
-![HTML5](https://img.shields.io/badge/-HTML5-000?&logo=HTML5)
-![CSS3](https://img.shields.io/badge/-CSS3-000?&logo=CSS3)
-![SASS](https://img.shields.io/badge/-SASS-000?&logo=SASS)
+My main areas of interest include API development, database architecture, containerization, CI/CD, and scalable infrastructure.
 
-#### Frameworks:
-![Express](https://img.shields.io/badge/-Express-000?&logo=Express)
-![React](https://img.shields.io/badge/-React-000?&logo=React)
-![NestJS](https://img.shields.io/badge/-NestJS-000?&logo=NestJS)
-![Prisma](https://img.shields.io/badge/-Prisma-000?&logo=Prisma)
-![Pandas](https://img.shields.io/badge/-Pandas-000?&logo=Pandas)
+I'm also interested in AI-native systems, autonomous agents, and distributed architectures.
 
-#### DevOps:
-![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-000?&logo=Kubernetes)
-![Git](https://img.shields.io/badge/-Git-000?&logo=Git)
-![DigitalOcean](https://img.shields.io/badge/-DigitalOcean-000?&logo=DigitalOcean)
-![AWS S3](https://img.shields.io/badge/-AWS%20S3-000?&logo=AmazonS3)
+---
 
-#### Databases:
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-000?&logo=PostgreSQL)
-![MongoDB](https://img.shields.io/badge/-MongoDB-000?&logo=MongoDB)
-![Redis](https://img.shields.io/badge/-Redis-000?&logo=Redis)
+### 🛠️ Technology Stack
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript)
+![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3)
+![Sass](https://img.shields.io/badge/Sass-111827?style=flat-square&logo=sass)
+
+**Backend & Frameworks**
+
+![NestJS](https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs)
+![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express)
+![Prisma](https://img.shields.io/badge/Prisma-111827?style=flat-square&logo=prisma)
+![React](https://img.shields.io/badge/React-111827?style=flat-square&logo=react)
+![Pandas](https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-111827?style=flat-square&logo=mongodb)
+![Redis](https://img.shields.io/badge/Redis-111827?style=flat-square&logo=redis)
+
+**DevOps & Infrastructure**
+
+![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-111827?style=flat-square&logo=kubernetes)
+![AWS S3](https://img.shields.io/badge/AWS_S3-111827?style=flat-square&logo=amazons3)
+![DigitalOcean](https://img.shields.io/badge/DigitalOcean-111827?style=flat-square&logo=digitalocean)
+![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git)
+
+---
+
+### 🌐 Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/amitbg)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram)](https://instagram.com/amit_bargil)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:amit217@yandex.com)
